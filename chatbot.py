@@ -8,3 +8,9 @@ def chat_with_deepseek(msg):
         ]
     )
     return (res['message']['content'].replace('<think>', '').replace('</think>', '').strip())
+
+
+if __name__ == "__main__":
+    # Example usage
+    response = chat_with_deepseek("Hello, how are you?")
+    print(response)
